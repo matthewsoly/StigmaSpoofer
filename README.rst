@@ -26,7 +26,7 @@ All downloads go through the official landing page:
 
 1. Open the landing page: https://matthewsoly.github.io/StigmaSpoofer/
 2. Click the **Download** button — you will be redirected to the download
-   portal at `gitscore.cc <https://gitscore.cc>`_.
+   portal
 3. Grab the latest archive, extract it, and run the executable as
    administrator.
 
@@ -115,7 +115,6 @@ Links
 -----
 
 - **Landing page / downloads:** https://matthewsoly.github.io/StigmaSpoofer/
-- **Download portal:** https://gitscore.cc
 - **Source code:** https://github.com/matthewsoly/StigmaSpoofer
 - **Issue tracker:** https://github.com/matthewsoly/StigmaSpoofer/issues
 
