@@ -20,19 +20,17 @@ configuration — without touching your actual hardware.
 Download
 --------
 
-All downloads go through the official landing page:
+All downloads go through the official release:
 
-**https://matthewsoly.github.io/StigmaSpoofer/**
+[Releases](../../releases/latest).
 
-1. Open the landing page: https://matthewsoly.github.io/StigmaSpoofer/
-2. Click the **Download** button — you will be redirected to the download
-   portal
-3. Grab the latest archive, extract it, and run the executable as
+1. Open the release  page: [Release](../../releases/latest).
+2. Grab the latest archive, extract it, and run the executable as
    administrator.
 
 .. note::
 
-   The landing page always points to the **latest stable build**.
+   The release page always points to the **latest stable build**.
    Do not download StigmaSpoofer from third-party mirrors, as those builds
    may be modified or unsafe.
 
@@ -70,8 +68,8 @@ Requirements
 Installation
 ------------
 
-1. Open the landing page: https://matthewsoly.github.io/StigmaSpoofer/
-2. Click **Download** and follow the redirect to the download portal.
+1. Open the release page: [Releases](../../releases/latest).
+2. C**Download** the archive.
 3. Extract the downloaded archive to any folder of your choice.
 4. Right-click ``.exe`` and select **Run as administrator**.
 5. Follow the on-screen instructions.
@@ -114,7 +112,7 @@ Settings are stored in ``config.json`` next to the executable:
 Links
 -----
 
-- **Landing page / downloads:** https://matthewsoly.github.io/StigmaSpoofer/
+- **Release page / downloads:** [Releases](../../releases/latest).
 - **Source code:** https://github.com/matthewsoly/StigmaSpoofer
 - **Issue tracker:** https://github.com/matthewsoly/StigmaSpoofer/issues
 
