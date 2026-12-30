@@ -1,4 +1,4 @@
-StigmaSpoofer v2.1
+StigmaSpoofer v2.2
 =============
 
 **StigmaSpoofer** is a free and open-source HWID spoofer designed for gaming
